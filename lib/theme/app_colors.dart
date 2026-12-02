@@ -22,24 +22,14 @@
 import 'package:material_ui/material_ui.dart';
 
 const availableColors = <Color>[
-  Color(0xFF009688), // Material Teal
-  Color(0xFF2196F3), // Material Blue
-  Color(0xFFBA68C8), // Material Purple Light
-  Color(0xFF00BCD4), // Material Cyan
-  Color(0xFF00FA9A), // Medium Spring Green
-  Color(0xFF4CAF50), // Green
-  Color(0xFF9ACD32), // Yellow Green
-  Color(0xFFCDDC39), // Lime
-  Color(0xFFF08080), // Light Coral
-  Color(0xFFE9967A), // Dark Salmon
-  Color(0xFFFFC0CB), // Pink
-  Color(0xFF6495ED), // Cornflower Blue
-  Color(0xFFA6C8FF), // Lighter Cornflower Blue
-  Color(0xFFFF9800), // Orange
-  Color(0xFFF8C733), // Cadmium Yellow
-  Color(0xFFBDB76B), // Dark Khaki
-  Color(0xFFC4A092), // Material Brown
-  Color(0xFFE2C09F), // Pale Peach
-  Color(0xff91cef4), // Material Skycolor
-  Color(0xFFAABBCC), // Light Steel Blue
+  Color(0xFF2E4D36), // Survey Corps Forest Green (Eren Default)
+  Color(0xFF388E3C), // Attack Titan Emerald
+  Color(0xFFB71C1C), // Titan Crimson
+  Color(0xFFD84315), // Rumbling Ember
+  Color(0xFF4B5320), // Scout Cloak Olive
+  Color(0xFF607D8B), // ODM Gear Steel
+  Color(0xFF8D6E63), // Wall Maria Stone
+  Color(0xFFD4AF37), // Paths Gold
+  Color(0xFF5D4037), // Marleyan Dusk
+  Color(0xFFA1887F), // Founding Bone
 ];

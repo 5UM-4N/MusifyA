@@ -31,6 +31,12 @@ const _pureBlackElevated = Color(0xFF0A0A0A);
 const _pureBlackContainer = Color(0xFF121212);
 const _pureBlackContainerHigh = Color(0xFF1A1A1A);
 
+// Eren Yeager (Attack on Titan) Theme Surfaces
+const _erenDarkBg = Color(0xFF101311); // Obsidian Night
+const _erenDarkCard = Color(0xFF171C18); // Scout Shadow
+const _erenLightBg = Color(0xFFF4F1EA); // Survey Corps Parchment
+const _erenLightCard = Color(0xFFEAE5D9); // Aged Map Parchment
+
 ColorScheme _withPureBlackSurfaces(ColorScheme scheme) => scheme.copyWith(
   surface: _pureBlack,
   surfaceDim: _pureBlack,
@@ -66,12 +72,12 @@ ThemeData getAppTheme(ColorScheme colorScheme) {
       colorScheme.brightness == Brightness.dark && usePureBlackColor.value;
 
   final bgColor = isLight
-      ? colorScheme.surface
-      : (isPureBlack ? _pureBlack : null);
+      ? _erenLightBg
+      : (isPureBlack ? _pureBlack : _erenDarkBg);
 
   final cardBgColor = isLight
-      ? colorScheme.surfaceContainerLow
-      : (isPureBlack ? _pureBlackElevated : null);
+      ? _erenLightCard
+      : (isPureBlack ? _pureBlackElevated : _erenDarkCard);
 
   // modified color scheme for pure black theme
   final effectiveColorScheme = isPureBlack
